@@ -1,0 +1,104 @@
+/* តាំងគញរប់យ៉ាង ដូចជាពណ៍របស់hover ជាដើម */
+:root{
+    --color-hover: rgb(178,178,0);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:   font-family: "Jost", sans-serif;;
+}
+.free-shipping{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+    padding: 8px;
+}
+.free-shipping span{
+    color: red;
+}
+.header{
+    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    /* លើក្រោម ឆ្វេងស្តាំ */
+    padding: 16px 10%;
+}
+
+.logo{
+    /* background-color: lightblue; */
+    display: flex
+}
+.menu{
+    font-size: 24px;
+    /* hide menu */
+    display: none;
+}
+.logo div p{
+    /* background-color: aqua; */
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.nac-bar{
+    background-color: lightpink;
+}
+
+.nav-bar nav{
+    display: flex;
+    gap: 20px;
+}
+
+nav{
+    background-color: lightpink;
+} 
+
+.a{
+    text-decoration: none;
+    color: black;
+}
+.a:hover{
+    text-decoration: underline;
+    /* take from root about */
+    text-decoration-color: var( --color-hover);
+}
+
+
+.icon{
+    /* background-color: lightgreen; */
+    display: flex;
+    gap: 12px;
+}
+.icon i{
+    font-size: 20px;
+}
+.icon{
+    color: var(--color-hover);
+    cursor: pointer;
+}
+
+/* Responsive Header for tablet */
+@media (max-width: 768px){
+
+    .nav-bar{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .logo{
+        display: flex;
+        gap: 16px;
+    }
+
+    .header{
+        padding: 16px 200%;
+        /* background-color: blue; */
+    }
+}
+   
+
